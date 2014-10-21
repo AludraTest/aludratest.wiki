@@ -1,0 +1,3 @@
+Welcome to the AludraTest Wiki!
+
+Best starting point would be the [[User Guide]].
