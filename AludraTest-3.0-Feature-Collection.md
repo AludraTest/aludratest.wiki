@@ -1,0 +1,10 @@
+This page collects all ideas for AludraTest 3.0; these may be new features as well as "things we do not like and have to change somehow". Feel free to add new items to the lists.
+
+## New Features
+
+* "Tags" for test cases (e.g. Annotation based); execution selection based on tags (e.g. "UI" AND NOT "Draft").
+
+## Changes
+
+* DataMarkerCheck class should not be used in a static way. Currently, init() call is required.
+* Component objects should not be instantiated (new()) from testing code (UIMaps). There should be some factory pattern applied which would allow for using IoC also within Component classes. This would require a massive amount of refactoring in client code.
