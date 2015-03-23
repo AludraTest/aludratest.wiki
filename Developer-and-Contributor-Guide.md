@@ -33,7 +33,7 @@ Push your newly created branch to your own repository:
 
 #### Work on the bugfix / feature
 
-Use your favourite IDE to work on the bugfix or feature. Do **not** push commits, because this would try to push them to the AludraTest repository (to AludraTest/bugfix1234), which would fail if you do not have the required rights. (If you are an AludraTest developer, it would not fail, which is even worse).
+Use your favourite IDE to work on the bugfix or feature. Do **not** push commits using the IDE, because this would try to push them to the AludraTest repository (to AludraTest/bugfix1234), which would fail if you do not have the required rights. (If you are an AludraTest developer, it would not fail, which is even worse).
 
 But commit as often as you like. If you want to save your commits to GitHub, just push your branch to "origin" (see next command).
 
@@ -49,4 +49,4 @@ When your Pull Request is created, an AludraTest maintainer will review it. This
 
 1. The Pull Request is being merged into AludraTest master. You will be notified about the merge. After the merge, you can safely delete your created branch.
 2. Comments are added to the Pull Request, e.g. asking for slight changes or improvements. You will be notified about the comments. Perform the requested changes and again commit & push to your branch (remember, push the branch to "origin"). This will automatically amend the Pull Request.
-3. The Pull Request is rejected. This could e.g. be the case if your Pull Request contains multiple independent changes, the change contains a new feature which does not match the overall AludraTest Roadmap, or similar reasons. A maintainer will always comment why the Pull Request is being rejected.
+3. The Pull Request is being rejected. This could e.g. be the case if your Pull Request contains multiple independent changes, the change contains a new feature which does not match the overall AludraTest Roadmap, or similar reasons. A maintainer will always comment why the Pull Request is being rejected.
