@@ -8,4 +8,4 @@ This page collects all ideas for AludraTest 3.0; these may be new features as we
 ## Changes
 
 * DataMarkerCheck class should not be used in a static way. Currently, init() call is required.
-* Component objects should not be instantiated (new()) from testing code (UIMaps). There should be some factory pattern applied which would allow for using IoC also within Component classes. This would require a massive amount of refactoring in client code.
+* Component objects should not be instantiated (new()) from testing code (UIMaps). There should be some factory pattern applied which would allow for using IoC also within Component classes. This would require a massive amount of refactoring in client code. ==> DONE
