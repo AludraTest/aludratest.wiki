@@ -3,7 +3,7 @@ This page collects all ideas for AludraTest 3.0; these may be new features as we
 ## New Features
 
 * "Tags" for test cases (e.g. Annotation based); execution selection based on tags (e.g. "UI" AND NOT "Draft"), see <https://github.com/AludraTest/aludratest/wiki/Draft-for-Filter-Category-based-Test-Execution>.
-* Annotations for Resources, @Resource analogous to @Source; Framework instantiates resources and monitors their usage, identifies deadlocks. Resource Manager can plan resource allocation (e.g. startup a VM)
+* Annotations for Resources, @Resource analogous to @Source; Framework instantiates resources and monitors their usage, identifies deadlocks. Resource Manager can plan resource allocation (e.g. startup a VM) ==> POSTPONED to 3.1 or later
 
 ## Changes
 
