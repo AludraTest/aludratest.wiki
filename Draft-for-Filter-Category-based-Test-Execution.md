@@ -5,8 +5,8 @@ A test class could be annotated like this:
 	@TestAttributes({
 	@TestAttribute(name = "author", value = "jdoe"),
 	@TestAttribute(name = "component", value = "core"),
-	@TestAttribute(name = "subcomponent", value = "mail")
-	@TestAttribute(name = "testgroup", value = "UAT")
+	@TestAttribute(name = "subcomponent", value = "mail"),
+	@TestAttribute(name = "testgroup", value = "UAT"),
 	@TestAttribute(name = "status", value = "Draft")
 	})
 	public class MyTestClass extends AludraTestCase {
