@@ -45,3 +45,12 @@ A "test suite" tree like this would be created:
 	  ...
 
 If no grouping is provided, the fallback could use the packages of the classes. A common root could be determined and removed, and the subpackages under this root are used to build the tree.
+
+## Missing attributes
+
+If an attribute is not set at all for a test class, the value "Unknown" should be used for grouping. For filtering, there should be an explicit placeholder for "not set":
+
+    author=(jdoe,mmiller,[]);status!=(Draft,InWork,[]);testgroup=UAT
+
+Meaning that, as author, only mmiller and jdoe are allowed, or the attribute author must not be set at all.
+For status, this must NOT be Draft or InWork, and it MUST be set (the "not set" is explicitly NOT allowed).
