@@ -4,7 +4,7 @@ This page collects all ideas for upcoming AludraTest versions; these may be new 
 
 ### New Features
 
-* "Tags" for test cases (e.g. Annotation based); execution selection based on tags (e.g. "UI" AND NOT "Draft"), see <https://github.com/AludraTest/aludratest/wiki/Draft-for-Filter-Category-based-Test-Execution>.
+* "Tags" for test cases (e.g. Annotation based); execution selection based on tags (e.g. "UI" AND NOT "Draft"), see <https://github.com/AludraTest/aludratest/wiki/Draft-for-Filter-Category-based-Test-Execution>. ==> DONE
 
 ### Changes
 
