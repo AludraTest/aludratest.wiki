@@ -17,6 +17,7 @@ This page collects all ideas for upcoming AludraTest versions; these may be new 
 
 * Annotations for Resources, @Resource analogous to @Source; Framework instantiates resources and monitors their usage, identifies deadlocks. Resource Manager can plan resource allocation (e.g. startup a VM)
 * Download support for files etc. from Selenium Service
+* SVN Service
 
 ### Changes
 
